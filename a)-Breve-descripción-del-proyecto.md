@@ -11,7 +11,7 @@ mejor ruta para pasar por los estudiantes y llegar al recinto académico.
 Como parte del proyecto la universidad ha solicitado la implementación de un prototipo que simule el
 funcionamiento de la aplicación. Lo anterior tiene por fin validar con los estudiantes aspectos de usabilidad de
 la versión final del producto.
-Este prototipo estará compuesto por los siguientes elementos:
+### Este prototipo estará compuesto por los siguientes elementos:
 ➔ StudentApp: Aplicación mobile para uso de los estudiantes sin vehículo.
 ➔ DriverApp: Aplicación mobile que usan los estudiantes que tienen vehículos.
 ➔ CarpoolingServer: Encargado de gestionar toda la lógica del sistema.
