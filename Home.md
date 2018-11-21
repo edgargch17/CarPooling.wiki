@@ -1,8 +1,9 @@
 Welcome to the CarPooling wiki!
 
-# Proyecto-2-CE1103 
+# Proyecto-3-CE1103 
 ## Tecnológico de Costa Rica
 ## Segundo semestre 2018
+# CarPooling
 ### Profesor:
 Antonio Gozalez Torres
 ### Estudiantes:
